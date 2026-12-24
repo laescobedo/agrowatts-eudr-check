@@ -1,0 +1,24 @@
+{
+  "name": "agrowatts-eudr",
+  "description": "AgroWatts EUDR tools for farmers, cooperatives, exporters and EU importers",
+  "owner": {
+    "name": "AgroWatts (Byte Technology Solutions LLC)",
+    "url": "https://agro-watts.com"
+  },
+  "plugins": [
+    {
+      "name": "eudr-quick-check",
+      "source": "./",
+      "description": "Free EUDR quick check: role and deadline, four-hectare polygon rule and a basic GeoJSON sanity check. English, Spanish, Portuguese.",
+      "version": "1.0.1",
+      "category": "compliance",
+      "keywords": [
+        "eudr",
+        "deforestation",
+        "compliance",
+        "geolocation"
+      ]
+    }
+  ],
+  "homepage": "https://github.com/laescobedo/agrowatts-eudr-check"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "eudr-quick-check",
+  "version": "1.0.1",
+  "description": "Free EUDR quick check: role and deadline, four-hectare polygon rule and a basic GeoJSON sanity check, in English, Spanish and Portuguese. Indicative only.",
+  "author": {
+    "name": "AgroWatts (Byte Technology Solutions LLC)",
+    "url": "https://agro-watts.com"
+  },
+  "homepage": "https://agro-watts.com",
+  "license": "MIT",
+  "keywords": [
+    "eudr",
+    "deforestation",
+    "compliance",
+    "eu",
+    "geolocation",
+    "coffee",
+    "cocoa",
+    "soy",
+    "cattle",
+    "palm-oil",
+    "rubber",
+    "wood",
+    "brazil",
+    "agriculture"
+  ],
+  "repository": "https://github.com/laescobedo/agrowatts-eudr-check"
+}
