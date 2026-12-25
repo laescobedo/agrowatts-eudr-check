@@ -16,7 +16,9 @@ D_SMALL = "2027-06-30"
 LANGS = ("en", "es", "pt")
 FOUR_HA = 4.0
 HIGH_RISK = {"BY", "KP", "MM", "RU"}
-STANDARD_RISK = {"BR", "ID", "MY", "CI", "CO", "PE", "CM", "PY"}
+# Source: EU Commission country classification list (benchmarking), https://green-forum.ec.europa.eu/countries-and-partnerships/country-classification-list_en
+# Mexico is listed there as "standard risk category" (checked 2026-12-25).
+STANDARD_RISK = {"BR", "ID", "MY", "CI", "CO", "PE", "CM", "PY", "MX"}
 COMMODITIES = ("coffee", "cocoa", "soy", "cattle", "palm_oil", "rubber", "wood")
 ALIASES = {"soya": "soy", "soja": "soy", "cafe": "coffee", "café": "coffee", "cacao": "cocoa", "cacau": "cocoa", "palm": "palm_oil",
            "oil_palm": "palm_oil", "dende": "palm_oil", "timber": "wood", "madera": "wood", "madeira": "wood", "ganado": "cattle", "gado": "cattle",

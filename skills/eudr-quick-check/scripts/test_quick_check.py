@@ -55,6 +55,20 @@ class Classify(unittest.TestCase):
         r = self.c(role="micro_small_primary", size="micro", established=True)
         self.assertIn("warn_simplified", r["warnings"])
 
+    def test_mexico_is_standard_risk(self):
+        # Mexico: standard risk per EU Commission country classification list.
+        self.assertEqual(qc.country_risk("MX"), "standard")
+        self.assertEqual(qc.country_risk("mx"), "standard")
+        self.assertEqual(self.c(country="MX")["country_risk"], "standard")
+        r = self.c(role="micro_small_primary", size="micro", established=True, country="MX")
+        self.assertIn("warn_simplified", r["warnings"])
+        self.assertEqual(r["effective_role"], "operator")
+
+    def test_country_risk_classes_unchanged(self):
+        self.assertEqual(qc.country_risk("BR"), "standard")
+        self.assertEqual(qc.country_risk("RU"), "high")
+        self.assertEqual(qc.country_risk("ZZ"), "unknown")
+
     def test_bad_input(self):
         with self.assertRaises(ValueError):
             self.c(role="alien")
